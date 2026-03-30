@@ -14,7 +14,7 @@ import sg from '../assets/sg.jpg';
 import sm from '../assets/sm.jpg'
 import ccn from '../assets/ccn.jpg';
 
-function ToursHeader() {
+function Tours() {
   const { t, i18n } = useTranslation();
 
   const scrollTo = (id) => {
@@ -386,4 +386,4 @@ function ToursHeader() {
   );
 }
 
-export default ToursHeader;
+export default Tours;
