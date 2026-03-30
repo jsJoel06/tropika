@@ -1,4 +1,4 @@
-import Tours from "./Page/tours"
+import Tours from "./pages/Tours";
 
 
 function App() {
